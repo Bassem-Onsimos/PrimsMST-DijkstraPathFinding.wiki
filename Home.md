@@ -4,7 +4,7 @@
 
 This project visualizes the implementation of two famous algorithms. Prim's algorithm, for finding the minimum spanning tree. As well as Dijkstra's algorithm, for finding the shortest path.
 
-It provides 2 modes to run the visualisation, one that is updated in real time with each move (live update mode), while the other breaks down the algorithm to show you how it actually works (debug algorithm mode).
+It provides 2 modes to run the visualisation, one that is updated in real time with each move (live update mode), while the other breaks down the algorithm and slows it down, to show you how it actually works (debug algorithm mode).
 
 ## About The Algorithms:
 
@@ -32,4 +32,6 @@ Both algorithms use weighted graphs here.
 - Hold the space bar and left click a node to set it as the starting point of the network. 
 
 ### Debug Algorithm:
-The debug mode uses the same controllers as the live update mode. The only difference is that you have to press the space bar to start the algorithm after building your network.
+The debug mode uses the same controllers as the live update mode. The only difference is that you have to press the space bar to start the algorithm after building your network. 
+
+In this mode, you can't edit the nodes while the algorithm is working.
