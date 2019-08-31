@@ -27,7 +27,7 @@ Both algorithms use weighted graphs here.
 - Left click a node to select it.
 - Left click and hold a node to move it.
 - Right click a node to delete it.
-- To create a path, select the source node, and then with the ctrl key held down either create a new node or select an existing one. The latter node will be the destination of that particular path.
+- To create a path, select the source node, and then with the ctrl key held down, either create a new node or select an existing one. The latter node will be the destination of that particular path.
 - Make complex networks and merge as many paths as you wish. A source node can have numerous destinations, and a destination node can have numerous sources. A node can be both a source and a destination in the same time.
 - Hold the space bar and left click a node to set it as the starting point of the network. 
 
